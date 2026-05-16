@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0px;
+        }
+        .main{
+            position: relative;
+            width: 100vw;
+            height: 100vh;
+            background-color: red;
+
+        }
+        .sub1{
+            position: absolute;
+            top: 10vh;
+            right: 10vw;
+            width: 70vw;
+            height: 80vh;
+            background-color: white;
+            border-radius: 80px 20px 80px 20px;
+
+        }
+        .sub2{
+            width: 30vw;
+            height: 50vh;
+            background-color: blue;
+            position: absolute;
+            top: 20vh;
+            left: 25vw;
+            border-radius: 80px 20px 80px 20px;
+            font-size: x-large;
+            padding-left: 30px;
+            color: white;
+        }
+        .sub3{
+            width: 30vw;
+            height: 50vh;
+            background-color: blue;
+            position: absolute;
+            top: 30vh;
+            right: 13vw;
+            border-radius: 80px 20px 80px 20px;
+        }
+        .sub3 img{
+            width: 90%;
+            height: 90%;
+            border-radius: 80px 20px 80px 20px;
+            margin-left:5%;
+            margin-top: 5%;
+            border:5px solid red;
+        }
+        .sub4{
+            display: none;
+            width: 30vw;
+            height: 50vh;
+            background-color: blue;
+            position: absolute;
+            top: 30vh;
+            right: 13vw;
+            border-radius: 80px 20px 80px 20px;
+        }
+        .sub4 img{
+            width: 90%;
+            height: 90%;
+            border-radius: 80px 20px 80px 20px;
+            margin-left:5%;
+            margin-top: 5%;
+            border:5px solid red;
+        }
+        .sub2 button{
+            width: 180px;
+            height: 50px;
+            background-color: black;
+            font-size: larger;
+            border-radius: 20px 5px 20px 5px;
+            color: aliceblue;
+            font-weight: bolder;
+            border:5px solid red;
+
+        }
+        
+        
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="sub1">
+            
+
+        </div>
+        <div class="sub2">
+            <h1 id="heading1">Messi</h1>
+            <h1 id="heading2">Forward</h1>
+            <h1 id="heading3" style="color: lightblue;">Argentina</h1>
+            <button id="b1" onclick="changeContent()" >Explore</button>
+
+        </div>
+        <div class="sub3" id="sub3">
+            <img src="https://editorial.uefa.com/resources/0250-0c5117f9053c-dee98f129f9c-1000/lionel_messi_barcelona_.jpeg">
+
+        </div>
+        <div class="sub4" id="sub4">
+            <img src="https://i.redd.it/0ogmy53wyq6a1.jpg">
+
+        </div>
+    </div>
+</body>
+<script>
+    function changeContent(){
+        document.getElementById("heading1").innerHTML="8 Ballon D'or"
+        document.getElementById("heading2").innerHTML="5 Champions League"
+        document.getElementById("heading3").innerHTML="1 world Cup"
+        document.getElementById("sub3").style.display="none"
+        document.getElementById("sub4").style.display="block"
+        
+
+    }
+</script>
+</html>
